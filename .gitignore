@@ -1,0 +1,8 @@
+exports/database.sqlite
+exports/database.sqlite-shm
+exports/database.sqlite-wal
+exports/n8nEventLog*.log
+exports/crash.journal
+exports/binaryData/
+exports/config
+
